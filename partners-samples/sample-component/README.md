@@ -83,7 +83,7 @@ sample-component/
 | Dependência | Versão | Escopo |
 | :--- | :--- | :--- |
 | `javax:javaee-api` | 8.0.1 | provided |
-| `com.fluig:fluig-api-tools` | 1.1.3 | provided |
+| `com.fluig:fluig-api-tools` | 1.1.4 | provided |
 | `oauth.signpost:signpost-core` | 2.1.1 | compile |
 
 ### Plugins de build

@@ -1,0 +1,33 @@
+# IDE
+.idea/
+*.iml
+.vscode/
+.project
+.classpath
+.settings/
+.metadata/
+.recommenders/
+*.launch
+
+# Build
+target/
+target-grunt/
+bin/
+test-output/
+reports/
+node_modules/
+bower_components/
+*.class
+*/MANIFEST.MF
+*.versionsBackup
+
+# Backups e temporários
+*~
+*.bak
+*.orig
+*.swp
+*.log
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
